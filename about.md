@@ -2,9 +2,10 @@
 
 Automatically downloads a levels songs/sfx!
 
-[Join the Discord](https://discord.gg/gy4BrxmWrF)
-
 # Credits
+veleraa (forked)
+
+Original creators
 Uproxide
 Elenex
 Doggo (moral support)
