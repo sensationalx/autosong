@@ -5,7 +5,7 @@ Automatically downloads a levels songs/sfx!
 # Credits
 veleraa (forked)
 
-Original creators
+Original creators:
 Uproxide
 Elenex
 Doggo (moral support)
