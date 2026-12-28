@@ -1,15 +1,24 @@
-{
-	"geode": "3.0.0",
-	"gd": {
-		"android": "2.206",
-        "win": "2.206"
+    "gd": {
+		"win": "2.2081",
+		"mac": "2.2081",
+		"android": "2.2081",
+		"ios": "2.2081"
 	},
-	"version": "v1.2.1",
-	"id": "uproxide.autosong",
-	"name": "AutoSong",
-	"developer": "Uproxide",
-	"description": "Automatically Downloads Level Songs!",
+	"version": "v1.0.0",
+	"id": "velera.autosong",
+	"name": "Autosong Reloaded",
+	"developer": "@veleraa",
+	"description": "Forked version of @Uproxide's AutoSong.",
 	"tags": [
 		"interface", "music", "utility"
 	]
+},
+	"repository": "https://github.com/sensationalx/autosong",
+	"early-load": true,
+	"links": {
+		"source": "https://github.com/sensationalx/autosong"
+	},
+	"dependencies": {
+		"geode.node-ids": ">=1.21.1"
+	}
 }
