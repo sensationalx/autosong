@@ -1,4 +1,5 @@
-    "gd": {
+{
+	"gd": {
 		"win": "2.2081",
 		"mac": "2.2081",
 		"android": "2.2081",
@@ -11,8 +12,7 @@
 	"description": "Forked version of @Uproxide's AutoSong.",
 	"tags": [
 		"interface", "music", "utility"
-	]
-},
+	],
 	"repository": "https://github.com/sensationalx/autosong",
 	"early-load": true,
 	"links": {
