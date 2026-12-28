@@ -1,5 +1,5 @@
 # AutoSong
 
-## Discontinued, Thanks for using :]
+## Recontinued, remade by veleraa :]
 
-2/10/2024 - 11/14/2024
+mod is not mine, full credits to uproxide, and others <3
